@@ -1,0 +1,50 @@
+﻿<Window x:Class="QuickStartPro.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QuickStartPro"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="700" Width="800">
+    <Grid>
+        <Grid RenderTransformOrigin="0.529,0.497">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="25*" />
+                <ColumnDefinition Width="75*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="10*"/>
+                <RowDefinition Height="10*"/>
+                <RowDefinition Height="10*"/>
+                <RowDefinition Height="10*"/>
+                <RowDefinition Height="50*"/>
+                <RowDefinition Height="10*"/>
+            </Grid.RowDefinitions>
+            <!--Search Date Section -->
+            <Label Content="Search Date" Grid.Row="0" Grid.Column="0"></Label>
+
+            <!--Search Criteria Section -->
+            <Label Content="Search Criteria" Grid.Row="1" Grid.Column="0"></Label>
+
+            <!--Search Button Section -->
+            <Grid Grid.Row="2" Grid.ColumnSpan="2" Margin="15,15,15,15">
+                <Button Content="Search Activities" Height="20"></Button>
+            </Grid>
+
+            <!--Display Button Section -->
+            <Grid Grid.Row="3" Grid.ColumnSpan="2" Margin="15,15,15,15">
+                <Button Content="Display All Activities" Height="20"></Button>
+            </Grid>
+
+            <!--DataGrid Section -->
+            <Grid Grid.Row="4" Grid.ColumnSpan="2" Margin="15,15,15,15">
+                <DataGrid></DataGrid>
+            </Grid>
+
+            <!--Add new event GOTO event add page -->
+            <Grid Grid.Row="5" Grid.Column="1" Margin="15,15,15,15">
+                <Button Margin="509,0,0,0" Content="Add New Event" Click="Click_Add_Event"></Button>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

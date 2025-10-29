@@ -1,0 +1,42 @@
+﻿<Window x:Class="QuickStartPro.AddEvent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QuickStartPro"
+        mc:Ignorable="d"
+        Title="AddEvent" Height="450" Width="800">
+    <Grid>
+        <Grid RenderTransformOrigin="0.529,0.497">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="15*" />
+                <ColumnDefinition Width="65*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="13*"/>
+                <RowDefinition Height="13*"/>
+                <RowDefinition Height="13*"/>
+                <RowDefinition Height="50*"/>
+                <RowDefinition Height="11*"></RowDefinition>
+            </Grid.RowDefinitions>
+            <!--Add Date Section -->
+            <Label Content="Date and Time" Grid.Row="0" Grid.Column="0"></Label>
+
+            <!--Add Title Section -->
+            <Label Content="Title" Grid.Row="1" Grid.Column="0"></Label>
+            <TextBox Grid.Row="1" Grid.Column="1" Text="Enter a Title"></TextBox>
+
+            <!--Add Cost Section -->
+            <Label Content="Cost" Grid.Row="2" Grid.Column="0"></Label>
+
+            <!--Fit&Ent File Path Section -->
+            <Grid Grid.Row="3" Grid.ColumnSpan="2" Margin="15,15,15,15">
+                
+            </Grid>
+
+            <!--Submit New Event Button -->
+            <Button Grid.Column="1" Grid.Row="4" Margin="500,5,5,5" Content="Confirm Event" Click="Confirm_New_Event"></Button>
+
+        </Grid>
+    </Grid>
+</Window>
